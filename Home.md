@@ -2,6 +2,9 @@ Welcome to the [Wapy.dev](https://www.wapy.dev/) wiki! This wiki contains helpfu
 
 ## Topics
 
+### [Environment Variables](https://github.com/meceware/wapy.dev/wiki/Environment-Variables)
+Learn how to configure the application.
+
 ### [Building Docker Image](https://github.com/meceware/wapy.dev/wiki/Building-Docker-Image)
 Learn how to build the Docker image locally.
 
