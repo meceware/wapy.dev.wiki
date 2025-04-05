@@ -2,6 +2,9 @@ Welcome to the [Wapy.dev](https://www.wapy.dev/) wiki! This wiki contains helpfu
 
 ## Topics
 
+### [Getting Started](https://github.com/meceware/wapy.dev/wiki/Getting-Started)
+Learn how to install the application with Docker.
+
 ### [Environment Variables](https://github.com/meceware/wapy.dev/wiki/Environment-Variables)
 Learn how to configure the application.
 
