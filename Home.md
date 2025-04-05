@@ -1,4 +1,4 @@
-Welcome to the wapy.dev wiki! This wiki contains helpful guides and documentation to get you started with Wapy.dev.
+Welcome to the [Wapy.dev](https://www.wapy.dev/) wiki! This wiki contains helpful guides and documentation to get you started.
 
 ## Topics
 
