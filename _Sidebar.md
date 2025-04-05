@@ -1,3 +1,5 @@
+## Pages
+
 [Getting Started](https://github.com/meceware/wapy.dev/wiki/Getting-Started)  
 Learn how to install the application with Docker.
 
