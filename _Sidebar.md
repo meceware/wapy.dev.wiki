@@ -1,0 +1,11 @@
+- [Getting Started](https://github.com/meceware/wapy.dev/wiki/Getting-Started)  
+  Learn how to install the application with Docker.
+
+- [Environment Variables](https://github.com/meceware/wapy.dev/wiki/Environment-Variables)  
+  Learn how to configure the application.
+
+- [Building Docker Image](https://github.com/meceware/wapy.dev/wiki/Building-Docker-Image)  
+  Learn how to build the Docker image locally.
+
+- [Database Backup and Restore](https://github.com/meceware/wapy.dev/wiki/Database-Backup-and-Restore)  
+  Find detailed instructions on how to back up and restore the database, including automation tips.
