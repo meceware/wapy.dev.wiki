@@ -1,6 +1,8 @@
 The `.env` file is used to configure the application. Below is a detailed explanation of the environment variables required for the application to function properly.
 
-All variables must be provided unless explicitly marked as optional.
+The `.env.example` file contains a complete list of variables to help you set up your environment. You can download and rename it as `.env`.
+
+**All variables must be provided unless explicitly marked as optional.**
 
 ## Site Configuration
 
