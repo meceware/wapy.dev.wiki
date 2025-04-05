@@ -1,5 +1,9 @@
-Welcome to the wapy.dev wiki!
+Welcome to the wapy.dev wiki! This wiki contains helpful guides and documentation to get you started with Wapy.dev.
 
-### Database Backup and Restore
+## Topics
 
-See [the doc](https://github.com/meceware/wapy.dev/wiki/Database-Backup-and-Restore) for more information on how to backup and restore the database.
+### [Building Docker Image](https://github.com/meceware/wapy.dev/wiki/Building-Docker-Image)
+Learn how to build the Docker image locally.
+
+### [Database Backup and Restore](https://github.com/meceware/wapy.dev/wiki/Database-Backup-and-Restore)
+Find detailed instructions on how to back up and restore the database, including automation tips.
