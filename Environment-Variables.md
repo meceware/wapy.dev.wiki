@@ -99,6 +99,13 @@ The following variables are used to configure the authentication system.
 - **Default**: `${SITE_URL}/api/auth`
 - **Note**: There is no need to change this value unless you have a custom setup.
 
+### `DISABLE_USER_REGISTRATION`
+
+- **Description**: The URL of the authentication endpoint. This is automatically derived from the `SITE_URL` variable.
+- **Default**: `false`
+- **Example**: `true` or `false`
+- **Guide**: [Disable New User Registration](https://github.com/meceware/wapy.dev/wiki/Disable-New-User-Registration)
+
 ## Github Configuration
 
 The following variables are optional and only required if you want to enable Github login for your application.
