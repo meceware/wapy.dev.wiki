@@ -37,9 +37,9 @@ The application requires environment variables to function properly.
   # On Linux (openssl and npm required)
   chmod +x ./scripts/setup.sh && ./scripts/setup.sh
   # or using Docker
-  docker run --rm --volume ./:/app --workdir /app node:23.11 bash -c "./scripts/setup.sh"
+  docker run --rm --volume ./:/app --workdir /app node:latest bash -c "./scripts/setup.sh"
   # On using Docker on Windows
-  docker run --rm --volume ${PWD}:/app --workdir /app node:23.11 bash -c "./scripts/setup.sh"
+  docker run --rm --volume ${PWD}:/app --workdir /app node:latest bash -c "./scripts/setup.sh"
   ```
 
   Alternatively, you can copy the `.env.example` file to `.env` and manually set the required environment variables.
