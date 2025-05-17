@@ -11,5 +11,8 @@ Learn how to configure the application.
 ### [Building Docker Image](https://github.com/meceware/wapy.dev/wiki/Building-Docker-Image)
 Learn how to build the Docker image locally.
 
+### [Disable New User Registration](https://github.com/meceware/wapy.dev/wiki/Disable-New-User-Registration)
+Find detailed instructions on how to disable new user registration.
+
 ### [Database Backup and Restore](https://github.com/meceware/wapy.dev/wiki/Database-Backup-and-Restore)
 Find detailed instructions on how to back up and restore the database, including automation tips.
