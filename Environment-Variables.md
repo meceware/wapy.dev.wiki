@@ -144,20 +144,20 @@ The following variables are required if you want to enable Keycloak login for yo
 
 - **Description**: The client ID for the Keycloak OAuth2/OpenID client.
 - **Default**: None
-- **Guide**: [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
 
 ### `KEYCLOAK_SECRET`
 
 - **Description**: The client secret for the Keycloak OAuth2/OpenID client.
 - **Default**: None
-- **Guide**: [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
 
 ### `KEYCLOAK_ISSUER`
 
 - **Description**: The issuer URL of the Keycloak realm.  
   Must include the realm name, e.g. `http://localhost:8080/realms/myrealm`.
 - **Default**: None
-- **Guide**: [Keycloak documentation](https://www.keycloak.org/documentation)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Keycloak documentation](https://www.keycloak.org/documentation)
 
 ## Authentik Configuration
 
@@ -167,20 +167,20 @@ The following variables are required if you want to enable Authentik login for y
 
 - **Description**: The client ID for the Authentik OAuth2/OpenID application.
 - **Default**: None
-- **Guide**: [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
 
 ### `AUTHENTIK_SECRET`
 
 - **Description**: The client secret for the Authentik OAuth2/OpenID application.
 - **Default**: None
-- **Guide**: [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
 
 ### `AUTHENTIK_ISSUER`
 
 - **Description**: The issuer URL for your Authentik provider.  
   Typically looks like `http://localhost:9000/application/o/<slug>/`.
 - **Default**: None
-- **Guide**: [Authentik provider configuration](https://docs.goauthentik.io/docs/providers/oauth2/)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Authentik provider configuration](https://docs.goauthentik.io/docs/providers/oauth2/)
 
 ## Push Notifications
 
