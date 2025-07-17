@@ -136,6 +136,52 @@ The following variables are optional and only required if you want to enable Goo
 - **Description**: The client secret for the Google OAuth application.
 - **Default**: None
 
+## Keycloak Configuration
+
+The following variables are required if you want to enable Keycloak login for your application.
+
+### `KEYCLOAK_ID`
+
+- **Description**: The client ID for the Keycloak OAuth2/OpenID client.
+- **Default**: None
+- **Guide**: [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
+
+### `KEYCLOAK_SECRET`
+
+- **Description**: The client secret for the Keycloak OAuth2/OpenID client.
+- **Default**: None
+- **Guide**: [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
+
+### `KEYCLOAK_ISSUER`
+
+- **Description**: The issuer URL of the Keycloak realm.  
+  Must include the realm name, e.g. `http://localhost:8080/realms/myrealm`.
+- **Default**: None
+- **Guide**: [Keycloak documentation](https://www.keycloak.org/documentation)
+
+## Authentik Configuration
+
+The following variables are required if you want to enable Authentik login for your application.
+
+### `AUTHENTIK_ID`
+
+- **Description**: The client ID for the Authentik OAuth2/OpenID application.
+- **Default**: None
+- **Guide**: [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
+
+### `AUTHENTIK_SECRET`
+
+- **Description**: The client secret for the Authentik OAuth2/OpenID application.
+- **Default**: None
+- **Guide**: [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
+
+### `AUTHENTIK_ISSUER`
+
+- **Description**: The issuer URL for your Authentik provider.  
+  Typically looks like `http://localhost:9000/application/o/<slug>/`.
+- **Default**: None
+- **Guide**: [Authentik provider configuration](https://docs.goauthentik.io/docs/providers/oauth2/)
+
 ## Push Notifications
 
 The following variables are optional and only required if you want to enable push notifications for your application.
