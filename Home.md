@@ -8,7 +8,7 @@ Learn how to install the application with Docker.
 ### [Environment Variables](https://github.com/meceware/wapy.dev/wiki/Environment-Variables)
 Learn how to configure the application.
 
-[Single Sign-On (SSO) Alternatives](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives)  
+### [Single Sign-On (SSO) Alternatives](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives)  
 Find detailed instructions on how to configure login with Keycloak or Authentik.
 
 ### [Webhook Integration](https://github.com/meceware/wapy.dev/wiki/Webhook-Integration)
