@@ -6,15 +6,19 @@ Before starting, ensure you have the following:
 
 **SMTP Email Server Configuration**
 
-Required for handling authentication emails and email notifications.
+Required for handling authentication emails and email notifications. (*Self-hosting without an SMTP server? [Here's how to configure Mailpit as an alternative](https://github.com/meceware/wapy.dev/wiki/Self%E2%80%90Hosting-without-SMTP-Email-Server).*)
 
 [Optional] **Github OAuth keys**
 
-Needed if you want to enable Github login.
+Only if you want to enable Github login.
 
 [Optional] **Google OAuth keys**
 
-Needed if you want to enable Google login.
+Only if you want to enable Google login.
+
+[Optional] **Keycloak/Authentik OAuth keys**
+
+Only if you want to use Keycloak and/or Authentik for self-hosters. (*[Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives)*)
 
 ## Installation
 
