@@ -12,9 +12,6 @@ Find detailed instructions on how to configure login with Keycloak or Authentik.
 [Self‐Hosting without SMTP Email Server](https://github.com/meceware/wapy.dev/wiki/Self%E2%80%90Hosting-without-SMTP-Email-Server)  
 Find detailed instructions on how to set up and configure Mailpit as a local SMTP server for self-hosted environments.
 
-[Webhook Integration](https://github.com/meceware/wapy.dev/wiki/Webhook-Integration)  
-Find detailed instructions on how to use webhook.
-
 [Disable New User Registration](https://github.com/meceware/wapy.dev/wiki/Disable-New-User-Registration)  
 Learn how to disable new user registration.
 
