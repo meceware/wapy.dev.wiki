@@ -87,18 +87,6 @@ The following variables are used to configure the authentication system.
 - **Example**: `a1b2c3d4e5f6g7h8i9j0`
 - **Guide**: Run `openssl rand -base64 32` to generate a secure password.
 
-### `AUTH_TRUST_HOST`
-
-- **Description**: Determines whether to trust the `Host` header in the authentication process.
-- **Default**: `true`
-- **Example**: `true` or `false`
-
-### `AUTH_URL`
-
-- **Description**: The URL of the authentication endpoint. This is automatically derived from the `SITE_URL` variable.
-- **Default**: `${SITE_URL}/api/auth`
-- **Note**: There is no need to change this value unless you have a custom setup.
-
 ### `DISABLE_USER_REGISTRATION`
 
 - **Description**: The URL of the authentication endpoint. This is automatically derived from the `SITE_URL` variable.
@@ -136,51 +124,34 @@ The following variables are optional and only required if you want to enable Goo
 - **Description**: The client secret for the Google OAuth application.
 - **Default**: None
 
-## Keycloak Configuration
+## Generic OAuth Configuration
 
-The following variables are required if you want to enable Keycloak login for your application.
+The following variables are required if you want to enable Keycloak, Authentik or other generic OAuth login for your application.
 
-### `KEYCLOAK_ID`
+### `GENERIC_AUTH_PROVIDER`
 
-- **Description**: The client ID for the Keycloak OAuth2/OpenID client.
+- **Description**: The name of the OAuth2/OpenID client.
 - **Default**: None
-- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
+- **Example**: `keycloak` or `authentik`
 
-### `KEYCLOAK_SECRET`
+### `GENERIC_AUTH_CLIENT_ID`
 
-- **Description**: The client secret for the Keycloak OAuth2/OpenID client.
+- **Description**: The client ID for the OAuth2/OpenID client.
 - **Default**: None
-- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Keycloak documentation](https://www.keycloak.org/getting-started/getting-started-docker)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives)
 
-### `KEYCLOAK_ISSUER`
+### `GENERIC_AUTH_CLIENT_SECRET`
 
-- **Description**: The issuer URL of the Keycloak realm.  
-  Must include the realm name, e.g. `http://localhost:8080/realms/myrealm`.
+- **Description**: The client secret for the OAuth2/OpenID client.
 - **Default**: None
-- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Keycloak documentation](https://www.keycloak.org/documentation)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives)
 
-## Authentik Configuration
+### `GENERIC_AUTH_ISSUER`
 
-The following variables are required if you want to enable Authentik login for your application.
-
-### `AUTHENTIK_ID`
-
-- **Description**: The client ID for the Authentik OAuth2/OpenID application.
+- **Description**: The issuer URL for your OAuth2/OpenID provider.  
+  Must include the realm or application path, e.g. `http://localhost:8080/realms/myrealm` for Keycloak or `http://localhost:9000/application/o/<slug>/` for Authentik.
 - **Default**: None
-- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
-
-### `AUTHENTIK_SECRET`
-
-- **Description**: The client secret for the Authentik OAuth2/OpenID application.
-- **Default**: None
-- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Authentik application setup](https://docs.goauthentik.io/docs/providers/oauth2/)
-
-### `AUTHENTIK_ISSUER`
-
-- **Description**: The issuer URL for your Authentik provider.  
-  Typically looks like `http://localhost:9000/application/o/<slug>/`.
-- **Default**: None
-- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives) and [Authentik provider configuration](https://docs.goauthentik.io/docs/providers/oauth2/)
+- **Guide**: [Integration guide](https://github.com/meceware/wapy.dev/wiki/Single-Sign%E2%80%90On-(SSO)-Alternatives)
 
 ## Push Notifications
 
